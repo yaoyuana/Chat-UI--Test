@@ -7,7 +7,13 @@
 - GitHub Pages（开启自动部署后）：https://yaoyuana.github.io/Chat-UI--Test/
 - 本地：`npm install && npm run dev` → http://localhost:5173
 
-第一次使用 Pages 时，到仓库 **Settings → Pages → Source** 选择 **GitHub Actions**。之后每次推送到 `main` 或 `cursor/**` 都会自动构建并发布。
+第一次使用 Pages 时，到仓库 **Settings → Pages**：
+
+1. Source 选 **Deploy from a branch**
+2. Branch 选 **`gh-pages`** / **/ (root)**
+3. Save
+
+之后每次推送到 `main` 或 `cursor/**` 都会自动构建并发布到 `gh-pages`。
 
 ## 交互要点
 
